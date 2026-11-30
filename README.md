@@ -1,19 +1,69 @@
-# 高性价比人生指南 · 阅读站
+# How to Live Better
 
-在线访问：https://siinxu.github.io/how-to-live-better/
+<p align="center">
+  <img src=".github/readme/banner.webp" alt="How to Live Better homepage hero" width="100%">
+</p>
 
-这是 [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)（《高性价比人生指南》）的重新排版阅读站：34 节、677 条建议，可按关键词、章节、证据等级、性价比和成本筛选；另含长文、术语表和核实记录。
+<p align="center">
+  [![Live](https://img.shields.io/badge/live-GitHub_Pages-2f4f3e?style=flat-square)](https://siinxu.github.io/how-to-live-better/)
+  ![Updates](https://img.shields.io/badge/updates-from_upstream-5a4a32?style=flat-square)
+  [![License](https://img.shields.io/badge/license-CC_BY_4.0-555555?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
+</p>
 
-- **内容**：条目、长文、核实记录的文字逐字取自原仓库，作者 eternity4719，以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。本站只改了排版、导航和交叉引用链接，未改动内容。内容以原仓库为准，发现错误请到[原仓库提 issue](https://github.com/eternity4719/HowToLiveBetter/issues)。
-- **同步版本**：见站点页脚显示的原仓库提交号。
-- **更新数据**：`git clone https://github.com/eternity4719/HowToLiveBetter /tmp/htlb && pip install markdown && python3 tools/build.py /tmp/htlb`，会重新生成 `data/`。
-- **视觉（v2）**：**Clarity Docs** — 参考 Refero（衬线编辑风 + 纸质画布）、Beautiful UI（编号 mono 标签 + 细线）、Linear（克制无光晕）、Mobbin（柔和底板）。刻意不用 UI Resource Hub 的近黑+电青。详见 [DESIGN.md](./DESIGN.md)。纯静态，无后端。
+A typographic reading site for *How to Live Better*: **677** evidence-graded tips in **34** sections, with filters for keyword, chapter, evidence grade, value and cost, plus long essays, a glossary and a verification log.
 
-## 多语言 / Languages
+**Live site:** [https://siinxu.github.io/how-to-live-better/](https://siinxu.github.io/how-to-live-better/)
 
-界面支持 简体中文、繁體中文、English、日本語、한국어、Bahasa Melayu、Tiếng Việt、Français、Español、Deutsch（右上角切换，记住选择；首次按浏览器语言/时区自动选择，也可用 `?lang=en`）。
 
-- 繁體中文：全部内容由简体原文经 OpenCC（s2tw）转换字形。
-- English / Español：条目标题、说人话、成本、收益、备注和章节导读来自 [dlgrv/HowToLiveBetter](https://github.com/dlgrv/HowToLiveBetter) 的非官方译本（Unlicense），只采用中文原文与本站同步版本一致的字段；来源引用不翻译。
-- 其他语言：界面、筛选、章节标题已翻译，条目正文保留中文原文。
-- 生成脚本见 `tools/i18n/`。
+## Screenshots
+
+<p align="center">
+  <img src=".github/readme/desktop-light.webp" alt="How to Live Better on a desktop, light theme" width="78%">
+  &nbsp;
+  <img src=".github/readme/mobile-light.webp" alt="How to Live Better on a phone, light theme" width="20%">
+</p>
+
+<p align="center">
+  <img src=".github/readme/desktop-dark.webp" alt="How to Live Better on a desktop, dark theme" width="78%">
+</p>
+
+
+## Highlights
+
+- Filter and search the full tip list; open any entry without leaving the typographic layout
+- Evidence grades and cost/benefit notes travel with each tip
+- Light and dark themes; ten UI languages from the switcher (or `?lang=en`)
+- Purely static — no backend
+
+## Data sources and licences
+
+Entry text, long essays and verification notes are taken **verbatim** from **[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)**, published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This site changes typography, navigation and cross-links only. The original repository is the source of truth; please file content issues there.
+
+This snapshot is synced to upstream commit `70cc838` (11 October 2026). The live footer also shows the upstream commit.
+
+English and Spanish field text (titles, plain-language explanations, cost, benefit, notes and chapter lead-ins) uses the unofficial translation in **[dlgrv/HowToLiveBetter](https://github.com/dlgrv/HowToLiveBetter)** (Unlicense), only where those fields still match this site's Chinese source version. Source citations are left untranslated. Traditional Chinese is converted from Simplified Chinese with OpenCC (`s2tw`). On the other locales, the UI and filters are translated; tip bodies remain in the original Chinese.
+
+Please keep the CC BY 4.0 attribution if you reuse the content.
+
+## Tech stack
+
+- Static HTML, CSS and JavaScript
+- Data built by `tools/build.py` from a local clone of the upstream book
+- Locale helpers in `tools/i18n/`
+- Newsreader / Geist / Geist Mono, packaged locally (SIL Open Font Licence) where used
+
+## Auto-update
+
+There is no hourly crawler: this is a reading site, not a news feed. To refresh the dataset from upstream:
+
+```bash
+git clone https://github.com/eternity4719/HowToLiveBetter /tmp/htlb
+pip install markdown
+python3 tools/build.py /tmp/htlb
+```
+
+That regenerates `data/`. The UI itself needs no build step.
+
+## Languages
+
+UI: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Malay, Vietnamese, French, Spanish and German. See the translation notes above for how much of each tip body is translated.
